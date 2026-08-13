@@ -1,0 +1,6 @@
+{
+  "name": "The Final Earth 2",
+  "description": "A vertical sci-fi city-building game where you build and manage a space colony.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
